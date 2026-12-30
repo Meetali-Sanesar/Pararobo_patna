@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ivory: #F6F4EF;
+  --color-ice: #DCEAFF;
+  --color-electric: #2257C7;
+  --color-warm-orange: #FFB86B;
+  --color-sage: #DCE8DF;
+  --color-charcoal: #252E3D;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.section-shell {
+  position: relative;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 1024px) {
+  .section-shell {
+    padding-top: 6.5rem;
+    padding-bottom: 6.5rem;
+  }
+}
+
+.dot-pattern {
+  background-image: radial-gradient(rgba(34, 87, 199, 0.22) 2px, transparent 2px);
+  background-size: 14px 14px;
+}
+
+.tilted-photo-card {
+  border-radius: 1.35rem;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 22px 48px -16px rgba(37, 46, 61, 0.22);
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.glass-pill-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 18px 40px -15px rgba(37, 46, 61, 0.14);
+}
+
+.icon-tile-3d {
+  background: linear-gradient(145deg, #FFFFFF 0%, #DCEAFF 100%);
+  border: 2px solid #FFFFFF;
+  box-shadow:
+    0 16px 32px -10px rgba(34, 87, 199, 0.25),
+    inset 0 -3px 6px rgba(34, 87, 199, 0.12);
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-electric focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+}

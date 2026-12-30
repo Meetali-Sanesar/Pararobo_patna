@@ -1,0 +1,58 @@
+.contact-section-surface {
+  background-color: #252E3D;
+  color: #F6F4EF;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(220, 234, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 234, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.contact-form-panel {
+  background-color: #F6F4EF;
+  color: #252E3D;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(220, 234, 255, 0.25);
+  box-shadow: 0 28px 65px -20px rgba(8, 13, 24, 0.45);
+}
+
+.contact-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1.5px solid rgba(37, 46, 61, 0.14);
+  background-color: #FFFFFF;
+  padding: 0.8rem 1rem;
+  font-size: 0.9375rem;
+  color: #252E3D;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-input::placeholder {
+  color: rgba(37, 46, 61, 0.45);
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: #2257C7;
+  box-shadow: 0 0 0 4px rgba(34, 87, 199, 0.14);
+}
+
+.contact-input-error {
+  border-color: #C93B3B;
+}
+
+.contact-input-error:focus {
+  border-color: #C93B3B;
+  box-shadow: 0 0 0 4px rgba(201, 59, 59, 0.14);
+}
+
+.contact-visual-card {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(220, 234, 255, 0.14);
+  background: linear-gradient(160deg, rgba(34, 87, 199, 0.16) 0%, rgba(37, 46, 61, 0.92) 55%, rgba(255, 184, 107, 0.08) 100%);
+  backdrop-filter: blur(8px);
+}
